@@ -38,6 +38,7 @@ Busco un rol backend o full stack, remoto o en Neiva.
     <td width="33%" valign="top">
       <h3><a href="https://github.com/Bugmain14/CRUD-Angular-Springboot">CRUD-Angular-Springboot</a></h3>
       Gestión de empleados full stack con arquitectura desacoplada.
+      <br/><a href="https://github.com/Bugmain14/CRUD-Angular-Springboot-frontend">Ver frontend</a>
       <br/><br/>
       <code>Angular</code> <code>Spring Boot</code> <code>Java 17</code>
     </td>
