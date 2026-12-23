@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=620&lines=Hola%2C+soy+Andres+%F0%9F%91%8B;Full-Stack+Developer;Laravel+%2B+PostgreSQL;Angular+%2B+TypeScript;Abierto+a+nuevas+oportunidades+%F0%9F%9A%80" alt="Presentación animada" />
 
 <p>
-  <a href="https://www.linkedin.com/in/andres-caicedo-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/TU_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=Bugmain14&style=for-the-badge&color=1f4e79&label=VISITAS" alt="Visitas al perfil" />
 </p>
 
