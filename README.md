@@ -2,10 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1530,50:13294b,100:1f4e79&height=220&section=header&text=Andres%20Caicedo&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Neiva%2C%20Colombia&descSize=20&descAlignY=58" width="100%" alt="Andres Caicedo, Full-Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=620&lines=Hola%2C+soy+Andres+%F0%9F%91%8B;Full-Stack+Developer;Laravel+%2B+PostgreSQL;Angular+%2B+TypeScript;Abierto+a+nuevas+oportunidades+%F0%9F%9A%80" alt="Presentación animada" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=620&lines=Hola%2C+soy+Andres+%F0%9F%91%8B;Full-Stack+Developer;Laravel+%2B+PostgreSQL;Vue.js+%2B+Angular;Abierto+a+nuevas+oportunidades+%F0%9F%9A%80" alt="Presentación animada" />
 
 <p>
-  <a href="https://www.linkedin.com/in/TU_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/andres-caicedo-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=Bugmain14&style=for-the-badge&color=1f4e79&label=VISITAS" alt="Visitas al perfil" />
 </p>
 
@@ -13,38 +13,42 @@
 
 ## 👨‍💻 Sobre mí
 
-Soy desarrollador full stack de Neiva, Colombia, con enfoque en backend: aplicaciones web, APIs y bases de datos con Laravel y PostgreSQL. Actualmente mantengo un sistema web que se usa en 11 sedes.
+Soy desarrollador full stack de Neiva, Colombia, con experiencia en backend y frontend. Actualmente desarrollo un sistema de gestión clínica que se usa en 11 sedes: **Laravel** y **PostgreSQL** en el backend y **Vue.js** en el frontend, desde el contrato de la API hasta la pantalla. También he construido una aplicación de préstamos y cobranzas y aplicaciones web en **Angular**.
 
 Busco un rol backend o full stack, remoto o en Neiva.
 
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,postgres,angular,ts,js&perline=12" alt="Stack principal" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,postgres,vue,angular,ts,js&perline=12" alt="Stack principal" />
   <br/>
   <img src="https://skillicons.dev/icons?i=python,react,html,css,git,github,vscode&perline=12" alt="Otras herramientas" />
 </p>
 
-<!-- PROYECTOS: completa con repos públicos y quita estas marcas de comentario.
 ## 🚀 Proyectos destacados
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Bugmain14/REPO_1">Proyecto 1</a></h3>
-      Qué hace y qué problema resuelve, en una línea.
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Bugmain14/laravel-products-api">laravel-products-api</a></h3>
+      API REST de productos con precios en varias divisas, roles, colas y 90 pruebas automatizadas.
       <br/><br/>
-      <code>Laravel</code> <code>PostgreSQL</code>
+      <code>Laravel 12</code> <code>Sanctum</code> <code>PHPUnit</code>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Bugmain14/REPO_2">Proyecto 2</a></h3>
-      Qué hace y qué problema resuelve, en una línea.
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Bugmain14/CRUD-Angular-Springboot">CRUD-Angular-Springboot</a></h3>
+      Gestión de empleados full stack con arquitectura desacoplada.
       <br/><br/>
-      <code>Angular</code> <code>TypeScript</code>
+      <code>Angular</code> <code>Spring Boot</code> <code>Java 17</code>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Bugmain14/Framework-roles-Azure">Framework-roles-Azure</a></h3>
+      Administración de roles con login corporativo de Azure Active Directory.
+      <br/><br/>
+      <code>Angular 18</code> <code>MSAL</code>
     </td>
   </tr>
 </table>
--->
 
 > Gran parte de mi trabajo está en repositorios privados; con gusto lo explico en una entrevista.
 
